@@ -1,0 +1,148 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: rgb(63, 7, 153);
+    color: rgb(255, 255, 255);
+    font-family: Arial, sans-serif;
+    max-width: 500px;
+    margin: 40px auto;
+    padding: 0 15px;
+    text-align: center;
+}
+
+h1 {
+    margin-bottom: 20px;
+}
+
+input, select {
+    padding: 12px;
+    border-radius: 8px;
+    border: none;
+    width: 100%;
+    margin-bottom: 10px;
+    font-size: 15px;
+}
+
+button {
+    padding: 10px 20px;
+    border-radius: 8px;
+    border: none;
+    background-color: rgb(255, 255, 255);
+    color: rgb(63, 7, 153);
+    font-weight: bold;
+    cursor: pointer;
+    margin: 5px;
+}
+
+ul {
+    list-style: none;
+    padding: 0;
+    margin-top: 25px;
+}
+
+li {
+    background-color: rgba(255, 255, 255, 0.15);
+    padding: 12px 15px;
+    margin-bottom: 10px;
+    border-radius: 8px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    cursor: pointer;
+}
+
+.delete-btn {  /* кнопка удаления фильма */
+    background: none;
+    border: none;
+    margin: 0;
+    padding: 0 5px;
+    font-size: 16px;
+}
+#randomBtn {  /* кнопка случайного выбора фильма */
+    background-color: #ffcc00;  
+    color: #121212;
+    font-weight: bold;
+}
+
+#randomResult {  /* результат случайного выбора фильма */
+    font-size: 18px;
+    font-weight: bold;
+    color: #ffcc00;
+    margin-top: 15px;
+    min-height: 24px;
+}
+
+
+#confirmModal { /* подтверждение удаления */
+    position: fixed; top: 0; left: 0; width: 100%; height: 100%;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background-color: rgba(0, 0, 0, 0.7);
+    display: flex; justify-content: center; align-items: center;
+    justify-content: center;
+    align-items: center;
+    
+}
+
+.modal-content {  /* содержимое модального окна */
+    background-color: #2a0866;
+    color: #ffffff;
+    padding: 25px;
+    border-radius: 12px;
+    border: 1px solid rgba(225, 225, 225, 0.2);
+    text-align: center;
+    button {
+        margin: 10px;
+        padding: 8px 20px;
+        border-radius: 5px;
+        border: none;
+        background-color: rgb(255, 255, 255);
+        color: rgb(63, 7, 153);
+        cursor: pointer;
+    }
+}
+
+
+#suggestions { /* список предложений фильмов */
+    margin-top: 5px;
+    background-color: #1e0547;
+    border-radius: 8px;
+    max-height: 250px;
+    overflow-y: auto;
+}
+
+#suggestions li { /* отдельное предложение фильма */
+    display: flex;
+    align-items: center;
+    justify-content: flex-start;
+    gap: 12px;
+    padding: 8px 12px;
+    margin-bottom: 2px;
+    cursor: pointer;
+}
+
+#suggestions li:hover { /* эффект наведения на предложение фильма */
+    background-color: rgba(255, 255, 255, 0.25);
+}
+
+.poster { /* постер фильма в списке предложений */
+    width: 40px;
+    height: 60px;
+    object-fit: cover;
+    border-radius: 4px;
+}
+
+.movie-info { /* информация о фильме в списке предложений */
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.hidden {  /* скрытие модального окна */
+    display: none !important;
+
+}
